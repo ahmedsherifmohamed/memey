@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mEmEy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="input-file-wrapper">
+            <label for="imageInput" class="input-file-label">Choose Image</label>
+            <input type="file" id="imageInput" accept="image/*">
+        </div>
+        <input type="text" id="topText" placeholder="Top Text">
+        <input type="text" id="bottomText" placeholder="Bottom Text">
+        <button id="generateBtn">Generate Meme</button>
+        <canvas id="memeCanvas" width="500" height="500"></canvas>
+        <button id="downloadBtn">Download Meme</button>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>
